@@ -46,7 +46,7 @@
             <td>하루계획, 건강사항, 특이사항 체크</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>09 : 00 ~ PM 12 : 00 </td>
+            <td>09 : 00 ~ 12 : 00 </td>
             <td>코딩</td>
             <td></td>
         </tr>
