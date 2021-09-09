@@ -21,7 +21,8 @@
   <summary>정재민</summary>
   <ul>
     <li>
-      <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
+      <a href=https://github.com/James940522><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square"></a> </li> 
+    <li>Position: Full-Stack</li>
     <li>Stack</li>
     <p>NODE js, EXPRESS, MYSql, Sequelize, Jwt, React, React-router-dom, React-Hooks, AXIOS</p>
     <li><span>Area of ​​Responsibility</span></li>
