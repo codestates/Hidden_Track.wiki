@@ -1,7 +1,7 @@
 # Team Rules
 
 ## 팀원 포지션
- [![Front-End](http://img.shields.io/badge/-Kang%20JOO%20Hyun-black?style=flat-square&logo=github&link=https://zzsza.github.io/)](https://zzsza.github.io/)
+ [![Front-End](http://img.shields.io/badge/-Front%End-black?style=flat-square&logo=github&link=https://zzsza.github.io/)](https://zzsza.github.io/)
 ## PR 형식
 [포지션] #PR number / commit message type: commit message<br>
 ( ex: [Client/server] #count / edit: Readme )
