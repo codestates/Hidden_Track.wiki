@@ -48,6 +48,7 @@
         <tr align="center" span style="font-size:18px">
             <td>09 : 00 ~ PM 12 : 00 </td>
             <td>코딩</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>12 : 00 ~ : 13 :00</td>
