@@ -39,11 +39,13 @@
             <td>time</td>
             <td>회의</td>
             <td>비고</td>
+            <td>휴식시간</td>
         </tr>
         <tr align="center" span style="font-size:18px" >
             <td>09 : 00 ~ 09 : 30</td>
             <td>미팅로그</td>
             <td>하루계획, 건강사항, 특이사항 체크</td>
+            <td rowspan="3" align="center">자율적으로</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>09 : 00 ~ 12 : 00 </td>
@@ -93,12 +95,13 @@
     </table>
 </left>
 *유동적으로 변경 될 수 있음<br><br>
-- 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
 
-## Issue
-- 아침회의 내용 정리( 각자 할일 등 )
+## Issue 형식
 - KPT 회고 
-- 이슈 사항( error code 등 )
+- Client task
+- Server task
+- 일정 특이사항
+- error 사항(디스코드 소통창과, issue 에도 loging)
 
 ## Branch 이름 형식
 - master
