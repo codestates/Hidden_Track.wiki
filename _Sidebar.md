@@ -1,6 +1,6 @@
 - [Home](https://github.com/codestates/hidden_track/wikii)
 - Team
-  - [Team Rule](https://github.com/codestates/hidden_track/wiki/Team-Rules)
+  - [Team Rule](https://github.com/codestates/hidden_track/wiki/Rules)
   - [Work log](https://github.com/codestates/hidden_track/wiki/Worklog)
   
 - 기획
