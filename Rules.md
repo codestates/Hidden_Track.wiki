@@ -66,10 +66,10 @@
 ## Branch 이름 형식
 - master
 - dev
-- feature
+- feature-기능 구현할 이름
 
 branch 이름 / 컴포넌트 이름<br>
-( ex: feature / login )
+( ex: feature-login )
 
 ## 변수이름 
 - Camel-case<br>
@@ -87,6 +87,6 @@ branch 이름 / 컴포넌트 이름<br>
 - NPM v7.21.0
 
 ## lint- 
-- beautify
+- JS semistandrard
 
 
