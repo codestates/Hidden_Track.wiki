@@ -53,6 +53,7 @@
         <tr align="center" span style="font-size:18px">
             <td>12 : 00 ~ : 13 :00</td>
             <td>점심식사</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>13 : 00 ~ : 13 :30</td>
@@ -62,6 +63,7 @@
         <tr align="center" span style="font-size:18px">
             <td>13 : 30 ~ : 17 :30</td>
             <td>코딩</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>17 : 30 ~ : 18 :00</td>
@@ -71,14 +73,17 @@
         <tr align="center" span style="font-size:18px">
             <td>18 : 00 ~ : 19 :00</td>
             <td>저녁식사</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>19 : 00 ~ : 21 :00</td>
             <td>코딩</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>21 : 00 ~ : 22 :00</td>
             <td>코드리뷰</td>
+            <td></td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>22 : 00 ~ </td>
