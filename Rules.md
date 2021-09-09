@@ -36,22 +36,48 @@
             </p>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>회의</td>
             <td>time</td>
-            <td>쉬는시간</td>
+            <td>회의</td>
         </tr>
         <tr align="center" span style="font-size:18px" >
-            <td>1st</td>
-            <td>AM 09 : 00 ~ 10 : 00</td>
-            <td rowspan="3" align="center">50분 마다 10분씩</td>
+            <td>09 : 00 ~ 09 : 30</td>
+            <td>미팅로그</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>Interim check</td>
-            <td>PM 17 : 30 ~ 18 : 00 </td>
+            <td>09 : 00 ~ PM 12 : 00 </td>
+            <td>코딩</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>2nd</td>
-            <td>PM 22 : 00 ~ 23 : 00</td>
+            <td>12 : 00 ~ : 13 :00</td>
+            <td>점심식사</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>13 : 00 ~ : 13 :30</td>
+            <td>중간점검</td>
         </tr>
     </table>
 </left>
