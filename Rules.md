@@ -85,7 +85,7 @@
         <tr align="center" span style="font-size:18px">
             <td>21 : 00 ~ : 22 :00</td>
             <td>코드리뷰</td>
-            <td>- 오늘 구현한 기능코드 같이 살펴보며<br>어떻게 동작되는지 원리파악하기<br>더 좋은 코드방향이 있다면 의견 제시</td>
+            <td>- 오늘 구현한 기능코드 같이 살펴보며<br>어떻게 동작되는지 원리파악하기<br>- 더 좋은 코드방향이 있다면 의견 제시</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>22 : 00 ~ </td>
