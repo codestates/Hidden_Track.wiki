@@ -1,7 +1,7 @@
 # Team Rules
 
 ## 팀원 포지션
-[ ![postion](http://img.shields.io/badge/-Back%20End-orange?style=flat-square&logo=github)![name](http://img.shields.io/badge/-Lee%20Youn%20Geun-informational?style=flat-square)](https://github.com/Realroot)<br>
+[ ![postion](http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github)![name](http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square)](https://github.com/Realroot)<br>
 [ ![postion](http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github)![name](http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square)](https://github.com/James940522)<br>
 [ ![postion](http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github)![name](http://img.shields.io/badge/-Wi%20Seok%20Ryang-informational?style=flat-square)](https://github.com/Achates09)<br>
 [ ![postion](http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github)![name](http://img.shields.io/badge/-Wi%20Seok%20Ryang-yellow?style=flat-square)](https://github.com/jjub0217)
