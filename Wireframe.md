@@ -11,3 +11,5 @@
 ![스크린샷, 2021-09-09 20-53-00](https://user-images.githubusercontent.com/83861190/132681045-7aa94713-98eb-4354-b77a-80486e661359.png)
 ![스크린샷, 2021-09-09 20-53-58](https://user-images.githubusercontent.com/83861190/132681179-ab52e92f-99f9-4e41-94e8-34de6320e207.png)
 ![스크린샷, 2021-09-09 20-47-43](https://user-images.githubusercontent.com/83861190/132680321-ec8d99ef-c175-4312-8d57-dc078fe33e8f.png)
+![스크린샷, 2021-09-09 21-24-17](https://user-images.githubusercontent.com/83861190/132685224-59776c88-7a7c-4bd5-8cfb-8451b2da4959.png)
+![스크린샷, 2021-09-09 21-24-29](https://user-images.githubusercontent.com/83861190/132685237-1886a525-9d2a-4409-baf2-8aeda54c28ac.png)
