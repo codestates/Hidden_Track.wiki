@@ -5,7 +5,8 @@
 <details>
   <summary>이윤근</summary>
   <ul>
-    <a href=https://github.com/Realroot><img src="http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square"/></a>
+<li>
+    <a href=https://github.com/Realroot><img src="http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square"/></a></li>
     <li>Stack: 넣어주세요</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
