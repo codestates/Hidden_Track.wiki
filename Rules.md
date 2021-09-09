@@ -2,7 +2,7 @@
 
 ## 팀원 포지션
  ![postion](http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github&link=https://github.com/jjub0217)
-
+ [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://zzsza.github.io/)]
 ## PR 형식
 [포지션] #PR number / commit message type: commit message<br>
 ( ex: [Client/server] #count / edit: Readme )
