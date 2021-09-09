@@ -42,13 +42,12 @@
     <li>Stack : 넣어주세요</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>회원가입 기능 구현</li>
-      <li>유효성 검사 기능 구현</li>
-      <li>클라이언트 axios 요청 구현</li>
-      <li>게시글 상세페이지 구현</li>
-      <li>게시글 좋아요, 싫어요 기능 구현</li>
-      <li>댓글 등록, 삭제 기능 구현</li>
-      <li>이미지 업로드 기능 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
 <details>
@@ -59,17 +58,13 @@
     <li>Stack : 넣어주세요</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>로그인 UI 구현</li>
-      <li>회원가입 UI 구현</li>
-      <li>헤더 UI 구현</li>
-      <li>메인 페이지 UI 구현</li>
-      <li>게시글 UI 구현</li>
-      <li>게시글 작성/수정 UI 구현</li>
-      <li>회원정보(My Page) UI 구현</li>
-      <li>유저 버튼 UI 구현</li>
-      <li>회원정보 설정 구현</li>
-      <li>유효성 검사 기능 구현</li>
-      <li>서버로 axios 요청 구현</li>
-      <li>이미지 등록 전 미리보기 기능 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
