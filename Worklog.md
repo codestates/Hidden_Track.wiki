@@ -6,14 +6,15 @@
   <summary>이윤근</summary>
   <ul>
     <a href=https://github.com/Realroot><img src="http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square"/></a>
-    <li>Stack: NODE.js, EXPRESS,EXPRESS-CORS, MYSql, Sequelize.multer,aws-sdk,jsonwebtoken</li>
+    <li>Stack: 넣어주세요</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>DB 기초 데이터 삽입</li>
-      <li>sequelize 관계 설정</li>
-      <li>유저 컨트롤러(로그인(token), 중복검사(아이디 닉네임), 유저정보수정)</li>
-      <li>게시물 컨트롤러(게시글 삭제,게시글 수정 ,좋아요,싫어요,게시글삭제 )</li>
-      <li>multer와 S3버킷을 이용한 이미지 업로드 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
 <details>
