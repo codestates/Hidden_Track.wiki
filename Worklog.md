@@ -22,8 +22,7 @@
   <summary>정재민</summary>
   <ul>
     <li>
-      Position: <a href=https://github.com/James940522><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square"></a> </li> 
-    <li>Position: Full-Stack</li>
+      Position <a href=https://github.com/James940522><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square"></a> </li> 
     <li>Stack : 넣어주세요</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
