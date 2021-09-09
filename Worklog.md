@@ -5,7 +5,7 @@
 <details>
   <summary>이윤근</summary>
   <ul>
-    <img src=http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github/>
+    <img src=http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github/><img src=http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square/>
     <li>Stack: NODE.js, EXPRESS,EXPRESS-CORS, MYSql, Sequelize.multer,aws-sdk,jsonwebtoken</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
