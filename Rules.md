@@ -38,10 +38,12 @@
         <tr align="center" span style="font-size:18px">
             <td>time</td>
             <td>회의</td>
+            <td>비고</td>
         </tr>
         <tr align="center" span style="font-size:18px" >
             <td>09 : 00 ~ 09 : 30</td>
             <td>미팅로그</td>
+            <td>하루계획, 건강사항, 특이사항 체크</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>09 : 00 ~ PM 12 : 00 </td>
@@ -54,6 +56,7 @@
         <tr align="center" span style="font-size:18px">
             <td>13 : 00 ~ : 13 :30</td>
             <td>중간점검</td>
+            <td>같이 해결해야할 부분들 체크</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>13 : 30 ~ : 17 :30</td>
@@ -62,10 +65,7 @@
         <tr align="center" span style="font-size:18px">
             <td>17 : 30 ~ : 18 :00</td>
             <td>중간점검</td>
-        </tr>
-        <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
-            <td>중간점검</td>
+            <td>같이 해결해야할 부분들 체크</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>18 : 00 ~ : 19 :00</td>
@@ -82,6 +82,7 @@
         <tr align="center" span style="font-size:18px">
             <td>22 : 00 ~ </td>
             <td>자율작업</td>
+            <td>새벽 4시 전까지는 취침</td>
         </tr>
     </table>
 </left>
