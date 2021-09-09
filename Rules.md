@@ -56,7 +56,11 @@
             <td>중간점검</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
+            <td>13 : 30 ~ : 17 :30</td>
+            <td>코딩</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>17 : 30 ~ : 18 :00</td>
             <td>중간점검</td>
         </tr>
         <tr align="center" span style="font-size:18px">
@@ -64,20 +68,20 @@
             <td>중간점검</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
-            <td>중간점검</td>
+            <td>18 : 00 ~ : 19 :00</td>
+            <td>저녁식사</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
-            <td>중간점검</td>
+            <td>19 : 00 ~ : 21 :00</td>
+            <td>코딩</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
-            <td>중간점검</td>
+            <td>21 : 00 ~ : 22 :00</td>
+            <td>코드리뷰</td>
         </tr>
         <tr align="center" span style="font-size:18px">
-            <td>13 : 00 ~ : 13 :30</td>
-            <td>중간점검</td>
+            <td>22 : 00 ~ </td>
+            <td>자율작업</td>
         </tr>
     </table>
 </left>
