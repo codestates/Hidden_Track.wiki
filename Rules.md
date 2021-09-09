@@ -1,7 +1,7 @@
 # Team Rules
 
 ## 팀원 포지션
-
+[![Front-End]()
 ## PR 형식
 [포지션] #PR number / commit message type: commit message<br>
 ( ex: [Client/server] #count / edit: Readme )
