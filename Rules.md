@@ -85,7 +85,7 @@
         <tr align="center" span style="font-size:18px">
             <td>21 : 00 ~ : 22 :00</td>
             <td>코드리뷰</td>
-            <td></td>
+            <td>- 오늘 구현한 기능코드 같이 살펴보며<br>어떻게 동작되는지 원리파악하기<br>더 좋은 코드방향이 있다면 의견 제시</td>
         </tr>
         <tr align="center" span style="font-size:18px">
             <td>22 : 00 ~ </td>
@@ -96,6 +96,12 @@
 </left>
 *유동적으로 변경 될 수 있음<br><br>
 
+### Communication Rule
+- 에러 해결한 것들은 공지해주기
+- 본인 담당이 아닌, 다른 컴포넌트를 수정해야 할때, 해당 컴포넌트 담당자와 소통하기(예시: app.js 와 같은 상위 컴포넌트)
+
+
+- 의사소통 해결이 도저히 안될때 엔지니어에게 권고받기
 ## Issue 형식
 - KPT 회고 
 - Client task
