@@ -18,7 +18,7 @@
   <ul>
     <li>
       <a href=https://github.com/James940522><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square"></a> </li> 
-    <li>Stack : React, React-router-dom, redux, sass, axios</li>
+    <li>Stack : React, React-Router-Dom, Redux, Sass, Axios</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>넣어주세요</li>
