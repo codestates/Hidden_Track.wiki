@@ -129,6 +129,10 @@ branch 이름 / 컴포넌트 이름<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. serverSignUp )<br>
 *함수 이름: 동사형 
 
+## className Naming Case
+- kebab-case (케밥 케이스)
+   - 하이픈으로 단어를 연결하는 표기법
+
 ## Directory & File 이름
 - Pascal-case<br>
 ( ex: 1. ClientSide<br>
