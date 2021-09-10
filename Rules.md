@@ -131,7 +131,7 @@ branch 이름 / 컴포넌트 이름<br>
 
 ## className Naming Case
 - kebab-case (케밥 케이스)
-   - 하이픈으로 단어를 연결하는 표기법
+   - 하이픈으로 단어를 연결하는 표기법<br>(ex: <div className="sign-up> , <div className="container-box"> )
 
 ## Directory & File 이름
 - Pascal-case<br>
