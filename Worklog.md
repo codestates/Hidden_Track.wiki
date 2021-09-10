@@ -34,7 +34,7 @@
   <ul>
     <li>
       <a href=https://github.com/Achates09><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Wi%20Seok%20Ryang-informational?style=flat-square"/></a> </li>
-    <li>Stack : 넣어주세요</li>
+    <li>Stack : React, React-Router-Dom, Axios, Redux, SASS</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>넣어주세요</li>
