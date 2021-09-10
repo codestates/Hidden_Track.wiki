@@ -11,7 +11,6 @@
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>넣어주세요</li>
-    
     </ul>
 </details>
 <details>
