@@ -1,4 +1,4 @@
-- [Home](https://github.com/codestates/hidden_track/wikii)
+- [Home](https://github.com/codestates/hidden_track/wiki)
 - Team
   - [Team Rule](https://github.com/codestates/hidden_track/wiki/Rules)
   - [Work log](https://github.com/codestates/hidden_track/wiki/Worklog)
