@@ -8,7 +8,6 @@
   - [DB Schema](https://github.com/codestates/hidden_track/wiki/Schema)
   - [System Architecture](https://github.com/codestates/hidden_track/wiki/System-Architecture)
   - [Wireframe](https://github.com/codestates/hidden_track/wiki/Wireframe)
-  - [UI Design]
   - [API](https://github.com/codestates/hidden_track/wiki/API)
   - [Functional Flow](https://github.com/codestates/hidden_track/wiki/Functional-Flow)
  
