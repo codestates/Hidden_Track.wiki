@@ -50,7 +50,7 @@
   <ul>
     <li>
       <a href=https://github.com/jjub0217><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Kang%20Joo%20Hyun-yellow?style=flat-square"/></a> </li> 
-    <li>Stack : SASS, Styled-Component, NODE, React, React-Hooks, React-router-dom, Redux, axios</li>
+    <li>Stack : SASS, React, React-Hooks, React-router-dom, Redux, axios</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>넣어주세요</li>
