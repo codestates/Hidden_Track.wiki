@@ -1,18 +1,19 @@
+
 https://taste1729.gitbook.io/hidden-track/
 
 
-1.user - artist / https://hiddentrack.link/user/
-POST / signin (로그인)
-POST / userinfo (토큰으로 유저정보 받아오기)
-GET / signout (로그아웃)
-GET / duplication(아이디 닉네임)
-POST / signup (회원가입)
-POST / userimage (유저이미지 s3에 올리고 url받기)
-PATCH / userimage (기존에꺼 지우고 수정된거 s3업로드) 
-DELETE / userimage (기본이미지로 전환)
-PATCH / password (비밀번호 변경)
-PATCH / nickname (닉네임 변경)
-PATCH / artist (아티스트계정으로 전환)
+## 1.user - artist / https://hiddentrack.link/user/
+- POST / signin (로그인)
+- POST / userinfo (토큰으로 유저정보 받아오기)
+- GET / signout (로그아웃)
+- GET / duplication(아이디 닉네임)
+- POST / signup (회원가입)
+- POST / userimage (유저이미지 s3에 올리고 url받기)
+- PATCH / userimage (기존에꺼 지우고 수정된거 s3업로드) 
+- DELETE / userimage (기본이미지로 전환)
+- PATCH / password (비밀번호 변경)
+- PATCH / nickname (닉네임 변경)
+- PATCH / artist (아티스트계정으로 전환)
 
 
 2.post / https://hiddentrack.link/post/
