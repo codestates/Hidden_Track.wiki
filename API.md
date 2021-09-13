@@ -1,7 +1,7 @@
-#gitbook url
+# gitbook url
 https://taste1729.gitbook.io/hidden-track/
 
-#API
+# API
 ## 1.user - artist / https://hiddentrack.link/user/
 - POST / signin (로그인)
 - POST / userinfo (토큰으로 유저정보 받아오기)
