@@ -1,7 +1,7 @@
 # 프로젝트 소개
 ## Logo
 
-![Screenshot from 2021-10-08 22-13-43](https://user-images.githubusercontent.com/81761175/136785608-f1289312-74ac-4fe7-8ae2-a33fc143db9d.png)
+![Screenshot from 2021-10-11 21-47-48](https://user-images.githubusercontent.com/81761175/136792467-5596d69d-0728-46b5-bc2e-6f189f935c2f.png)
 
 ## About
 
