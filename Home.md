@@ -37,7 +37,7 @@ HIDDEN TRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수�
 | ----------- | ----------- |
 | <a href="https://github.com/Realroot">이윤근</a> | 🏴 Backend |
 | <a href="https://github.com/Achates09">위석량</a> | 🏳 Frontend |
-| <a href="https://github.com/James940522">정재민</a> | 🏁 Full Stack |
+| <a href="https://github.com/James940522">정재민</a> | 🏳 Frontend |
 | <a href="https://github.com/jjub0217">강주현</a> | 🏳 Frontend |
 
 # For project details
