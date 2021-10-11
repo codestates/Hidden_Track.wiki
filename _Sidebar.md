@@ -11,5 +11,3 @@
   - [API](https://github.com/codestates/hidden_track/wiki/API)
   - [Functional Flow](https://github.com/codestates/hidden_track/wiki/Functional-Flow)
  
-
-- [기술 레퍼런스]
