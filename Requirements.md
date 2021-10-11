@@ -1,5 +1,5 @@
 # 프로젝트 요구사항
-인기차트,최신차트,
+
 ## Bare minimum requirements
 
 _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:_
