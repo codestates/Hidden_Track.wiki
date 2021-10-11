@@ -7,7 +7,7 @@
 
 판에 박힌 음악차트, 어디서든 똑같은 음원 순위.. 지겨우셨나요?
 
-HIDDENTRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수들이 직접 등록한 색다른 음악을 감상할 수 있습니다.
+HIDDEN TRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수들이 직접 등록한 색다른 음악을 감상할 수 있습니다.
 
 나만의 유니크한 PlayList를 구성하고, 화려한 visualizer까지 즐겨보세요!
 
@@ -15,9 +15,16 @@ HIDDENTRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수�
 
 
 
-## 🔨 Architecture
+## 🛠Architecture
+
+### 🔨Functional Flow  
+
 ![스크린샷 2021-09-14 오후 5 45 58](https://user-images.githubusercontent.com/62126380/133227204-093cf223-c7b8-49ef-8196-c9c346d9bedd.png)
 ![스크린샷 2021-09-14 오후 5 50 09](https://user-images.githubusercontent.com/62126380/133226942-08dd14d3-f749-4b69-a095-e82d4447fed3.png)
+
+### 🔧System
+
+![Screenshot_from_2021-09-09_20-33-38](https://user-images.githubusercontent.com/83861190/132682497-522eecf6-9485-40c2-a863-5f1e8a5cf7fe.png)
 
 
 # 😁 팀을 소개합니다.
@@ -35,5 +42,7 @@ HIDDENTRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수�
 
 # For project details
 
-<a font-size=500px href="https://github.com/codestates/take-care-of-my-closet/wiki">checkout WIKI</a>
+<a font-size=500px href="https://www.hiddentrack.link">Go HIDDEN TRACK</a>
+
+<a font-size=500px href="https://github.com/codestates/hidden_track/wiki">checkout WIKI</a>
 
