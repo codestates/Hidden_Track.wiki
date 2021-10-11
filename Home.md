@@ -1,8 +1,23 @@
 # 프로젝트 소개
 ## Logo
+
 ![Screenshot from 2021-10-08 22-13-43](https://user-images.githubusercontent.com/81761175/136785608-f1289312-74ac-4fe7-8ae2-a33fc143db9d.png)
+
 ## About
 
+판에 박힌 음악차트, 어디서든 똑같은 음원 순위.. 지겨우셨나요?
+
+HIDDENTRACK에서는 신인 가수, 대중적으로 알려지지 않은 가수들이 직접 등록한 색다른 음악을 감상할 수 있습니다.
+
+나만의 유니크한 PlayList를 구성하고, 화려한 visualizer까지 즐겨보세요!
+
+## 💻 기술 스택
+
+
+
+## 🔨 Architecture
+![스크린샷 2021-09-14 오후 5 45 58](https://user-images.githubusercontent.com/62126380/133227204-093cf223-c7b8-49ef-8196-c9c346d9bedd.png)
+![스크린샷 2021-09-14 오후 5 50 09](https://user-images.githubusercontent.com/62126380/133226942-08dd14d3-f749-4b69-a095-e82d4447fed3.png)
 
 
 # 😁 팀을 소개합니다.
