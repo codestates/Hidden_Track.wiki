@@ -10,7 +10,7 @@
     <li>Stack : node,express,jwt,sequelize,mysql,aws-sdk,multer,cors</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>DB Schema 구성및 관계설정</li>
+      <li>DB Schema 구성 및 관계설정</li>
       <li>User CRUD 구현</li>
       <li>track CRUD 구현</li>
       <li>댓글 playlist CRUD 구현</li>
