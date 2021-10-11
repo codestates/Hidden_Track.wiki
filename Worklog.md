@@ -61,9 +61,17 @@
   <ul>
     <li>
       <a href=https://github.com/jjub0217><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Kang%20Joo%20Hyun-yellow?style=flat-square"/></a> </li> 
-    <li>Stack : SASS, React, React-Hooks, React-router-dom, Redux, axios</li>
+    <li>Stack : SASS, React, React-Hooks, React-router-dom, Redux, axios, React-Slick, AOS</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
+      <li>Landing 페이지 구현</li>
+      <li>로그인 기능 모달창 컴포넌트 구현</li>
+      <li>Nav 컴포넌트 구현</li>
+      <li>React Slick 라이브러리를 이용한 이미지 슬라이드 컴포넌트 구현</li>
+      <li>Recommend 컴포넌트 구현</li>
+      <li>LodingIndicator 컴포넌트 구현</li>
+      <li>회원정보수정 페이지 구현</li>
+      <li>회원탈퇴 기능 모달창 구현</li>
+      <li>Footer 컴포넌트 구현</li>
     </ul>
 </details>
