@@ -37,12 +37,14 @@
     <li>Stack : React, React-Router-Dom, Axios, Redux, SASS</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>회원가입 페이지 구현</li>
+      <li>유효성 검사</li>
+      <li>검색 페이지 구현</li>
+      <li>장르 컴포넌트 구현</li>
+      <li>리덕스 세팅</li>
+      <li>음원 상세 페이지 구현</li>
+      <li>댓글 기능 구현</li>
+      <li>좋아요 기능 구현</li>
     </ul>
 </details>
 <details>
