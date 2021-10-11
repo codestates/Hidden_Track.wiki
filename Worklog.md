@@ -21,12 +21,11 @@
     <li>Stack : React, React-Router-Dom, Redux, Sass, Axios</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>music player(sidebar) 구현 / React-h5-audio-player</li>
+      <li>visualizer(음원 시각화) 구현 / WEB-Audio-API</li>
+      <li>음원 등록 수정 페이지 구현</li>
+      <li>해시태그 컴포넌트 구현</li>
+      <li>Error 핸들링</li>
     </ul>
 </details>
 <details>
