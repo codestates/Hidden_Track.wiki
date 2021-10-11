@@ -7,7 +7,7 @@
   <ul>
 <li>
     <a href=https://github.com/Realroot><img src="http://img.shields.io/badge/-Back%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Lee%20Youn%20Geun-orange?style=flat-square"/></a></li>
-    <li>Stack : node,express,jwt,sequelize,mysql,aws-sdk,multer,cors</li>
+    <li>Stack : node,express,jwt,sequelize,mysql,aws-sdk,multer,cors,fuzzy,axios,</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>DB Schema 구성 및 관계설정</li>
