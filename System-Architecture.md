@@ -1,1 +1,1 @@
-![Screenshot_from_2021-09-09_20-33-38](https://user-images.githubusercontent.com/83861190/132682497-522eecf6-9485-40c2-a863-5f1e8a5cf7fe.png)
+![시스템아키텍쳐](https://user-images.githubusercontent.com/83861190/137131064-81eb7a60-5ae2-4aa0-992c-66c1cddf5e0e.png)
