@@ -4,7 +4,7 @@
   - [Work log](https://github.com/codestates/hidden_track/wiki/Worklog)
   
 - 기획
-  - [collection of links by plan](https://github.com/codestates/Hidden_Track/wiki/%EA%B8%B0%ED%9A%8D%EB%B3%84-%EB%A7%81%ED%81%AC-%EB%AA%A8%EC%9D%8C)
+  - [기획별 링크 모음](https://github.com/codestates/Hidden_Track/wiki/collection-of-links-by-plan)
   - [Requirements](https://github.com/codestates/hidden_track/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/hidden_track/wiki/Schema)
   - [System Architecture](https://github.com/codestates/hidden_track/wiki/System-Architecture)
