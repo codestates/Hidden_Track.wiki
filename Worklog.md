@@ -3,25 +3,16 @@
 <br>
 <br>
 <details>
-  <summary>이윤근</summary>
+  <summary>메인 페이지</summary>
   <div>
 <img  alt="메인 페이지" src="https://github.com/user-attachments/assets/c62fbb61-8f15-4829-af7e-60834dce5c9c" />
 
 </details>
 <details>
-  <summary>정재민</summary>
-  <ul>
-    <li>
-      <a href=https://github.com/James940522><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Jung%20Jae%20Min-blueviolet?style=flat-square"></a> </li> 
-    <li>Stack : React, React-Router-Dom, Redux, Sass, Axios</li>
-    <li><span>Area of ​​Responsibility</span></li>
-    <ul>
-      <li>music player(sidebar) 구현 / React-h5-audio-player</li>
-      <li>visualizer(음원 시각화) 구현 / WEB-Audio-API</li>
-      <li>음원 등록 수정 페이지 구현</li>
-      <li>해시태그 컴포넌트 구현</li>
-      <li>Error 핸들링</li>
-    </ul>
+  <summary>상품 상세 페이지</summary>
+<div>
+<img alt="상품 상세 페이지" src="https://github.com/user-attachments/assets/5556d77e-30a5-43d1-a95c-e668b37c8c35" />
+</div>
 </details>
 <details>
   <summary>위석량</summary>
